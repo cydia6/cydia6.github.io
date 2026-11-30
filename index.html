@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+<title>越狱系列-地址</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+        background: #fff;
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+        color: #333;
+        font-size: 14px;
+    }
+
+    /* 顶部图片 */
+    .header-banner {
+        width: 100%;
+        display: block;
+        background: #000;
+    }
+
+    .header-banner img {
+        width: 100%;
+        display: block;
+        height: auto;
+    }
+
+    /* 公告 */
+    .notice {
+        padding: 10px 12px;
+        color: #d32f2f;
+        font-size: 12px;
+        line-height: 1.6;
+        border-bottom: 1px solid #eee;
+    }
+
+    .notice b {
+        color: #b71c1c;
+    }
+
+    /* 原来的三栏切换 */
+    .nav-tabs {
+        display: flex;
+        border-bottom: 1px solid #e6e6e6;
+        background: #fff;
+    }
+
+    .nav-tabs a {
+        flex: 1;
+        text-align: center;
+        padding: 12px 0;
+        text-decoration: none;
+        color: #666;
+        font-size: 14px;
+        position: relative;
+    }
+
+    .nav-tabs a.active {
+        color: #07c160;
+        font-weight: 600;
+    }
+
+    .nav-tabs a.active::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        transform: translateX(-50%);
+        width: 30px;
+        height: 2px;
+        background: #07c160;
+    }
+
+    /* 内容区 */
+    .tab-pane {
+        display: none;
+        padding: 10px 12px 20px;
+    }
+
+    .tab-pane.active {
+        display: block;
+    }
+
+    /* 列表项，尽量还原你原来的样式 */
+    .list-item {
+        display: flex;
+        align-items: center;
+        padding: 12px 0;
+        border-bottom: 1px solid #f2f2f2;
+        gap: 12px;
+    }
+
+    .list-item .icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 8px;
+        background-size: cover;
+        background-position: center;
+        background-color: #f5f5f5;
+        flex-shrink: 0;
+    }
+
+    .list-item .info {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .list-item .title {
+        font-size: 14px;
+        color: #222;
+        font-weight: 600;
+        margin-bottom: 3px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .list-item .desc {
+        font-size: 12px;
+        color: #888;
+        line-height: 1.4;
+    }
+
+    .list-item .down {
+        padding: 6px 14px;
+        background: #07c160;
+        color: #fff;
+        border-radius: 4px;
+        text-decoration: none;
+        font-size: 13px;
+        flex-shrink: 0;
+    }
+
+    .list-item .down-gray {
+        background: #bbb;
+    }
+
+    /* 去掉异常符号 */
+    .no-icon {
+        color: transparent;
+        font-size: 0;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- 顶部图，还原你原来的顶图 -->
+<div class="header-banner">
+    <img src="./cn/top.jpg" alt="顶部图" />
+</div>
+
+<!-- 公告 -->
+<div class="notice">
+    <b>公告：</b>下面链接3个包包干的激活码通用，喜欢用哪个就用哪个包。主微信必须使用7.09或7.012版本，分身推荐使用8.039防封版。<br />
+    👿征服者999最高支持iPhone X的14系统，主微信最高支持8.012版本，分身使用8.036或7.09。
+</div>
+
+<!-- 三栏切换 -->
+<div class="nav-tabs">
+    <a href="#" class="tab-link active" data-tab="tab1">微❤️系列</a>
+    <a href="#" class="tab-link" data-tab="tab2">微信分身</a>
+    <a href="#" class="tab-link" data-tab="tab3">钉钉抖音</a>
+</div>
+
+<!-- 第一栏 -->
+<div class="tab-pane active" id="tab1">
+
+    <div class="list-item">
+        <div class="icon" style="background-image:url(/cn/cydia.png);"></div>
+        <div class="info">
+            <div class="title">越狱系列-合集</div>
+            <div class="desc"></div>
+        </div>
+        <a class="down" href="https://www.lanzn.com/s/yyshh" target="_blank">下载</a>
+    </div>
+
+    <div class="list-item">
+        <div class="icon" style="background-image:url(./cn/w.png);"></div>
+        <div class="info">
+            <div class="title">包包干-使用教程</div>
+            <div class="item-desc">教程说明</div>
+        </div>
+        <a class="down" href="https://www.lanzn.com/s/jccc" target="_blank">教程</a>
+    </div>
+
+    <div class="list-item">
+        <div class="icon" style="background-image:url(/cn/ck.png);"></div>
+        <div class="info">
+            <div class="title">新刺客联盟代上传</div>
+            <div class="desc">支持12-13-14-15-16-17-18系统</div>
+        </div>
+        <a class="down" href="https://www.lanzn.com/s/Cklm" target="_blank">下载</a>
+    </div>
+
+</div>
+
+<!-- 第二栏 -->
+<div class="tab-pane" id="tab2">
+
+    <div class="list-item">
+        <div class="icon" style="background-image:url(/cn/f.png);"></div>
+        <div class="info">
+            <div class="title">8023-8036越狱分身直登</div>
+            <div class="desc">支持征服者999、刺客系列、包包干系列</div>
+        </div>
+        <a class="down" href="https://www.lanzn.com/b03jvr15c" target="_blank">下载</a>
+    </div>
+
+    <div class="list-item">
+        <div class="icon" style="background-image:url(/cn/fs.png);"></div>
+        <div class="info">
+            <div class="title">8.039越狱分身内置功能版</div>
+            <div class="desc">支持包包干系列、新刺客联盟</div>
+        </div>
+        <a class="down" href="https://www.lanzn.com/b007uw1m2b" target="_blank">下载</a>
+    </div>
+
+    <div class="list-item">
+        <div class="icon" style="background-image:url(/cn/f.png);"></div>
+        <div class="info">
+            <div class="title">7.09越狱分身</div>
+            <div class="desc"></div>
+        </div>
+        <a class="down" href="https://www.lanzn.com/b03kewted" target="_blank">下载</a>
+    </div>
+
+    <div class="list-item">
+        <div class="icon" style="background-image:url(/cn/f.png);"></div>
+        <div class="info">
+            <div class="title">主微信7.09-8012-8023可刷脸</div>
+            <div class="desc">主微信直登，主号直登</div>
+        </div>
+        <a class="down" href="https://www.lanzn.com/b007uw1m6f" target="_blank">下载</a>
+    </div>
+
+    <div class="list-item">
+        <div class="icon" style="background-image:url(./cn/alist.png);"></div>
+        <div class="info">
+            <div class="title">Alist分身备用地址</div>
+            <div class="desc">12系统只支持7.09和8.023，13系统以上支持所有版本</div>
+        </div>
+        <a class="down" href="https://pan.slos.cc" target="_blank">进入</a>
+    </div>
+
+</div>
+
+<!-- 第三栏 -->
+<div class="tab-pane" id="tab3">
+
+    <div class="list-item">
+        <div class="icon" style="background-image:url(/cn/ddt.png);"></div>
+        <div class="info">
+            <div class="title">免越狱钉钉透</div>
+            <div class="desc">代上传，需自签定制</div>
+        </div>
+        <a class="down" href="https://www.lanzn.com/s/nDDM" target="_blank">下载</a>
+    </div>
+
+    <div class="list-item">
+        <div class="icon" style="background-image:url(/cn/dy.png);"></div>
+        <div class="info">
+            <div class="title">抖音秒透</div>
+            <div class="desc">代上传，需自签定制</div>
+        </div>
+        <a class="down" href="https://pan.slos.cc" target="_blank">下载</a>
+    </div>
+
+    <div class="list-item">
+        <div class="icon" style="background-image:url(/cn/ddt.png);"></div>
+        <div class="info">
+            <div class="title">越狱版钉钉6K、钉钉狮王狂透、钉钉教父</div>
+            <div class="desc">仅支持越狱8-9-10-11-12系统</div>
+        </div>
+        <a class="down" href="https://www.lanzn.com/s/ddktt" target="_blank">下载</a>
+    </div>
+
+    <div class="list-item">
+        <div class="icon" style="background-image:url(/cn/ddt.png);"></div>
+        <div class="info">
+            <div class="title">钉钉光速秒</div>
+            <div class="desc">支持越狱、巨魔或自签定制</div>
+        </div>
+        <a class="down" href="https://www.lanzn.com/s/nDDM" target="_blank">下载</a>
+    </div>
+
+</div>
+
+<script>
+    const tabLinks = document.querySelectorAll('.tab-link');
+    const tabPanes = document.querySelectorAll('.tab-pane');
+
+    tabLinks.forEach((link, index) => {
+        link.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            tabLinks.forEach(l => l.classList.remove('active'));
+            tabPanes.forEach(p => p.classList.remove('active'));
+
+            this.classList.add('active');
+            tabPanes[index].classList.add('active');
+        });
+    });
+</script>
+
+</body>
+</html>
